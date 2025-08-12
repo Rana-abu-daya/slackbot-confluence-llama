@@ -1,0 +1,6 @@
+llama-index>=0.10.0
+openai
+slack_bolt
+flask
+atlassian-python-api
+python-dotenv
